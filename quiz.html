@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Fruit Personality Quiz!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="java.js" defer></script>
+</head>
+<body id="quiz-body">
+    
+    <h1 id="fruit-quiz-title">Your Fruit Personality Quiz!</h1>
+    <form id="fruit-form">
+        <!-- QUESTION ONE -->
+        <div>
+            <p class="question"><span class="numbers">1.</span> What is your biggest hobby?</p>
+            <div class="quiz-questions">
+                <div>
+                    <input type="radio" name="hobby" value="apple" id="apple1" required>
+                    <label for="apple1">Gardening or Baking</label>
+                </div>
+                <div>
+                    <input type="radio" name="hobby" value="blueberry" id="blueb1">
+                    <label for="blueb1">Reading (Paranormal Romance) Novels</label>
+                </div>
+                <div>
+                    <input type="radio" name="hobby" value="cherry" id="cherry1">
+                    <label for="cherry1">Sewing</label>
+                </div>
+                <div>
+                    <input type="radio" name="hobby" value="grape" id="grape1">
+                    <label for="grape1">Puzzles</label>
+                </div>
+                <div>
+                    <input type="radio" name="hobby" value="lemon" id="lemon1">
+                    <label for="lemon1">Watching Movies or Gaming</label>
+                </div>
+                <div>
+                    <input type="radio" name="hobby" value="lychee" id="lychee1">
+                    <label for="lychee1">Dancing or Singing</label>
+                </div>
+                <div>
+                    <input type="radio" name="hobby" value="mango" id="mango1">
+                    <label for="mango1">Playing my Favorite Sport</label>
+                </div>
+                <div>
+                    <input type="radio" name="hobby" value="strawberry" id="straw1">
+                    <label for="straw1">Anything to Do With Art</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- QUESTION TWO -->
+        <div>
+            <p class="question"><span class="numbers">2.</span> Pick a positive Adjective to describe yourself:</p>
+            <div class="quiz-questions">
+                <div>
+                    <input type="radio" name="positiveAdj" value="apple" id="apple2" required>
+                    <label for="apple2">Humble</label>
+                </div>
+                <div>
+                    <input type="radio" name="positiveAdj" value="blueberry" id="blueb2">
+                    <label for="blueb2">Creative</label>
+                </div>
+                <div>
+                    <input type="radio" name="positiveAdj" value="cherry" id="cherry2">
+                    <label for="cherry2">Witty</label>
+                </div>
+                <div>
+                    <input type="radio" name="positiveAdj" value="grape" id="grape2">
+                    <label for="grape2">Intelegent</label>
+                </div>
+                <div>
+                    <input type="radio" name="positiveAdj" value="lemon" id="lemon2">
+                    <label for="lemon2">Funny</label>
+                </div>
+                <div>
+                    <input type="radio" name="positiveAdj" value="lychee" id="lychee2">
+                    <label for="lychee2">Energetic</label>
+                </div>
+                <div>
+                    <input type="radio" name="positiveAdj" value="mango" id="mango2">
+                    <label for="mango2">Resilient</label>
+                </div>
+                <div>
+                    <input type="radio" name="positiveAdj" value="strawberry" id="straw2">
+                    <label for="straw2">Friendly</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- QUESTION THREE -->
+        <div>
+            <p class="question"><span class="numbers">3.</span> Pick a negative adjective to describe yourself:</p>
+            <div class="quiz-questions">
+                <div>
+                    <input type="radio" name="negativeAdj" value="apple" id="apple3" required>
+                    <label for="apple3">Simpleminded</label>
+                </div>
+                <div>
+                    <input type="radio" name="negativeAdj" value="blueberry" id="blueb3">
+                    <label for="blueb3">Asocial</label>
+                </div>
+                <div>
+                    <input type="radio" name="negativeAdj" value="cherry" id="cherry3">
+                    <label for="cherry3">Supercilious</label>
+                </div>
+                <div>
+                    <input type="radio" name="negativeAdj" value="grape" id="grape3">
+                    <label for="grape3">Pragmatic</label>
+                </div>
+                <div>
+                    <input type="radio" name="negativeAdj" value="lemon" id="lemon3">
+                    <label for="lemon3">Sour</label>
+                </div>
+                <div>
+                    <input type="radio" name="negativeAdj" value="lychee" id="lychee3">
+                    <label for="lychee3">Overbearing</label>
+                </div>
+                <div>
+                    <input type="radio" name="negativeAdj" value="mango" id="mango3">
+                    <label for="mango3">Indecisive</label>
+                </div>
+                <div>
+                    <input type="radio" name="negativeAdj" value="strawberry" id="straw3">
+                    <label for="straw3">Naive</label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- QUESTION FOUR -->
+        <div>
+            <p class="question"><span class="numbers">4.</span> Which outfit resembles your style most?</p>
+            <div class="quiz-questions">
+                <div>
+                    <input type="radio" name="outfit" value="apple" id="apple4" required>
+                    <label for="apple4"><img src="Photos/outfits/AppleOutfit.jpg" alt="apple_outfit"></label>
+                </div>
+                <div>
+                    <input type="radio" name="outfit" value="blueberry" id="blueb4">
+                    <label for="blueb4"><img src="Photos/outfits/BlueberryOutfit.jpg" alt="blueberry_outfit"></label>
+                </div>
+                <div>
+                    <input type="radio" name="outfit" value="cherry" id="cherry4">
+                    <label for="cherry4"><img src="Photos/outfits/CherryOutfit.jpg" alt="cherry_outfit"></label>
+                </div>
+                <div>
+                    <input type="radio" name="outfit" value="grape" id="grape4">
+                    <label for="grape4"><img src="Photos/outfits/GrapeOutfit.jpg" alt="grape_outfit"></label>
+                </div>
+                <div>
+                    <input type="radio" name="outfit" value="lemon" id="lemon4">
+                    <label for="lemon4"><img src="Photos/outfits/LemonOutfit.jpg" alt="lemon_outfit"></label>
+                </div>
+                <div>
+                    <input type="radio" name="outfit" value="lychee" id="lychee4">
+                    <label for="lychee4"><img src="Photos/outfits/LycheeOutfit.jpg" alt="lychee_outfit"></label>
+                </div>
+                <div>
+                    <input type="radio" name="outfit" value="mango" id="mango4">
+                    <label for="mango4"><img src="Photos/outfits/MangoOutfit.jpg" alt="mango_outfit"></label>
+                </div>
+                <div>
+                    <input type="radio" name="outfit" value="strawberry" id="straw4">
+                    <label for="straw4"><img src="Photos/outfits/StrawberryOutfit.jpg" alt="strawberry_outfit"></label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- QUESTION FIVE -->
+        <div>
+            <p  class="question"><span class="numbers">5.</span> What would your dream job be?</p>
+            <div class="quiz-questions">
+                <div>
+                    <input type="radio" name="job" value="apple" id="apple5" required>
+                    <label for="apple5">A Farmer or Small Town Bakery Owner</label>
+                </div>
+                <div>
+                    <input type="radio" name="job" value="blueberry" id="blueb5">
+                    <label for="blueb5">A Journalist</label>
+                </div>
+                <div>
+                    <input type="radio" name="job" value="cherry" id="cherry5">
+                    <label for="cherry5">A Fashion Designer</label>
+                </div>
+                <div>
+                    <input type="radio" name="job" value="grape" id="grape5">
+                    <label for="grape5">Something in Law</label>
+                </div>
+                <div>
+                    <input type="radio" name="job" value="lemon" id="lemon5">
+                    <label for="lemon5">A Streamer</label>
+                </div>
+                <div>
+                    <input type="radio" name="job" value="lychee" id="lychee5">
+                    <label for="lychee5">A Dancer or Popstar</label>
+                </div>
+                <div>
+                    <input type="radio" name="job" value="mango" id="mango5">
+                    <label for="mango5">A Professional Athlete</label>
+                </div>
+                <div>
+                    <input type="radio" name="job" value="strawberry" id="straw5">
+                    <label for="straw5">An Artist or Graphic Designer</label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- QUESTION SIX -->
+        <div>
+            <p  class="question"><span class="numbers">6.</span> What is your favorite Mythical Creature?</p>
+            <div class="quiz-questions">
+                <div>
+                    <input type="radio" name="creature" value="apple" id="apple6" required>
+                    <label for="apple6">Centaur</label>
+                </div>
+                <div>
+                    <input type="radio" name="creature" value="blueberry" id="blueb6">
+                    <label for="blueb6">Werewolf</label>
+                </div>
+                <div>
+                    <input type="radio" name="creature" value="cherry" id="cherry6">
+                    <label for="cherry6">Vampire</label>
+                </div>
+                <div>
+                    <input type="radio" name="creature" value="grape" id="grape6">
+                    <label for="grape6">Siren</label>
+                </div>
+                <div>
+                    <input type="radio" name="creature" value="lemon" id="lemon6">
+                    <label for="lemon6">Dragon</label>
+                </div>
+                <div>
+                    <input type="radio" name="creature" value="lychee" id="lychee6">
+                    <label for="lychee6">Unicorn</label>
+                </div>
+                <div>
+                    <input type="radio" name="creature" value="mango" id="mango6">
+                    <label for="mango6">Gnome</label>
+                </div>
+                <div>
+                    <input type="radio" name="creature" value="strawberry" id="straw6">
+                    <label for="straw6">Fairy</label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- QUESTION SEVEN -->
+        <div>
+            <p class="question"><span class="numbers">7.</span> What is / was your favorite subject in school?</p>
+            <div class="quiz-questions">
+                <div>
+                    <input type="radio" name="subject" value="apple" id="apple7" required>
+                    <label for="apple7">Agriculture Education</label>
+                </div>
+                <div>
+                    <input type="radio" name="subject" value="blueberry" id="blueb7">
+                    <label for="blueb7">English</label>
+                </div>
+                <div>
+                    <input type="radio" name="subject" value="cherry" id="cherry7">
+                    <label for="cherry7">Home Ec</label>
+                </div>
+                <div>
+                    <input type="radio" name="subject" value="grape" id="grape7">
+                    <label for="grape7">Social Studies</label>
+                </div>
+                <div>
+                    <input type="radio" name="subject" value="lemon" id="lemon7">
+                    <label for="lemon7">Recess / Lunch</label>
+                </div>
+                <div>
+                    <input type="radio" name="subject" value="lychee" id="lychee7">
+                    <label for="lychee7">Drama / Theatre</label>
+                </div>
+                <div>
+                    <input type="radio" name="subject" value="mango" id="mango7">
+                    <label for="mango7">P.E.</label>
+                </div>
+                <div>
+                    <input type="radio" name="subject" value="strawberry" id="straw7">
+                    <label for="straw7">Art</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- QUESTION EIGHT -->
+        <div>
+            <p  class="question"><span class="numbers">8.</span> What is your favorite beverage?</p>
+            <div class="quiz-questions">
+                <div>
+                    <input type="radio" name="beverage" value="apple" id="apple8" required>
+                    <label for="apple8">Tap Water</label>
+                </div>
+                <div>
+                    <input type="radio" name="beverage" value="blueberry" id="blueb8">
+                    <label for="blueb8">Lattes</label>
+                </div>
+                <div>
+                    <input type="radio" name="beverage" value="cherry" id="cherry8">
+                    <label for="cherry8">Sparkling Water</label>
+                </div>
+                <div>
+                    <input type="radio" name="beverage" value="grape" id="grape8">
+                    <label for="grape8">Wine</label>
+                </div>
+                <div>
+                    <input type="radio" name="beverage" value="lemon" id="lemon8">
+                    <label for="lemon8">Any Energy Drink</label>
+                </div>
+                <div>
+                    <input type="radio" name="beverage" value="lychee" id="lychee8">
+                    <label for="lychee8">Sweet Shakes</label>
+                </div>
+                <div>
+                    <input type="radio" name="beverage" value="mango" id="mango8">
+                    <label for="mango8">Gatorade or Powerade</label>
+                </div>
+                <div>
+                    <input type="radio" name="beverage" value="strawberry" id="straw8">
+                    <label for="straw8">Warm Cider</label>
+                </div>
+            </div>
+        </div>
+
+        <!-- QUESTION NINE -->
+        <div>
+            <p  class="question"><span class="numbers">9.</span> How would you avoid awkward silence?</p>
+            <div class="quiz-questions">
+                <div>
+                    <input type="radio" name="silence" value="apple" id="apple9" required>
+                    <label for="apple9">Ask About Their Person's Favorite Dessert</label>
+                </div>
+                <div>
+                    <input type="radio" name="silence" value="blueberry" id="blueb9">
+                    <label for="blueb9">Awkwardly Overshare About the Book I'm Reading</label>
+                </div>
+                <div>
+                    <input type="radio" name="silence" value="cherry" id="cherry9">
+                    <label for="cherry9">Give Them Constructive Criticism on Their Outfit</label>
+                </div>
+                <div>
+                    <input type="radio" name="silence" value="grape" id="grape9">
+                    <label for="grape9">Keep the silence, It Doesn't Bother Me</label>
+                </div>
+                <div>
+                    <input type="radio" name="silence" value="lemon" id="lemon9">
+                    <label for="lemon9">Idk? Why Don't They Ask Me How My Day Is or Something?</label>
+                </div>
+                <div>
+                    <input type="radio" name="silence" value="lychee" id="lychee9">
+                    <label for="lychee9">Compliment Their Shirt, I've Been Dying to Say Something About It!</label>
+                </div>
+                <div>
+                    <input type="radio" name="silence" value="mango" id="mango9">
+                    <label for="mango9">Ask Them to Play a Game</label>
+                </div>
+                <div>
+                    <input type="radio" name="silence" value="strawberry" id="straw9">
+                    <label for="straw9">Share Your Shower Thoughts— How do Birds Fly... Like Actually?</label>
+                </div>
+            </div>
+        </div>
+        
+
+        <!-- QUESTION TEN -->
+        <div>
+            <p  class="question"><span class="numbers">10.</span> If you could pick one mediocre superpower, what would it be?</p>
+            <div class="quiz-questions">
+                <div>
+                    <input type="radio" name="powers" value="apple" id="apple10" required>
+                    <label for="apple10">Photographic Memory, but Only for Mundane Details</label>
+                </div>
+                <div>
+                    <input type="radio" name="powers" value="blueberry" id="blueb10">
+                    <label for="blueb10">Invisibility, but It Switches On and Off When You Sneeze</label>
+                </div>
+                <div>
+                    <input type="radio" name="powers" value="cherry" id="cherry10">
+                    <label for="cherry10">Outfit Change at Will, but Only with Clothes You Already Own</label>
+                </div>
+                <div>
+                    <input type="radio" name="powers" value="grape" id="grape10">
+                    <label for="grape10">Perfect Lip Reading</label>
+                </div>
+                <div>
+                    <input type="radio" name="powers" value="lemon" id="lemon10">
+                    <label for="lemon10">Sleeplessness</label>
+                </div>
+                <div>
+                    <input type="radio" name="powers" value="lychee" id="lychee10">
+                    <label for="lychee10">Telekinesis, but Only for Objects Under 1lb</label>
+                </div>
+                <div>
+                    <input type="radio" name="powers" value="mango" id="mango10">
+                    <label for="mango10">A 25% Temporary Speed Boost When You Snap Your Fingers</label>
+                </div>
+                <div>
+                    <input type="radio" name="powers" value="strawberry" id="straw10">
+                    <label for="straw10">Art Block Immunity</label>
+                </div>
+            </div>
+        </div>
+        <button type="button" id="quiz-submit-button">S U B M I T</button>
+    </form>
+
+</body>
+</html>
